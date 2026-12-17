@@ -2,60 +2,81 @@
   "areas": [
     {
       "dimension": "Survive and Thrive",
-      "name": "Health and nutrition",
-      "description": "Maternal health, immunization, nutrition and mental health"
+      "name": "Survive and Thrive",
+      "description": "Maternal health, immunization, nutrition and mental health",
+      "searchTerms": [
+        "Health and nutrition"
+      ]
     },
     {
-      "dimension": "Learn",
-      "name": "Education",
-      "description": "Early learning, basic education and skills"
+      "dimension": "Learn and Acquire Skills for the Future",
+      "name": "Learn and Acquire Skills for the Future",
+      "description": "Early learning, basic education and skills",
+      "searchTerms": [
+        "Education",
+        "Learn"
+      ]
     },
     {
-      "dimension": "Protection",
-      "name": "Child protection",
-      "description": "Violence, harmful practices and online safety"
+      "dimension": "Protection from Violence, Abuse, Exploitation, Neglect, and Harmful Practices",
+      "name": "Protection from Violence, Abuse, Exploitation, Neglect, and Harmful Practices",
+      "description": "Violence, harmful practices and online safety",
+      "searchTerms": [
+        "Child protection",
+        "Protection"
+      ]
     },
     {
       "dimension": "Safe and Sustainable Environment",
-      "name": "Environment and safety",
-      "description": "Climate, disasters, clean water and sanitation"
+      "name": "Safe and Sustainable Environment",
+      "description": "Climate, disasters, clean water and sanitation",
+      "searchTerms": [
+        "Environment and safety"
+      ]
     },
     {
       "dimension": "Equitable Life Opportunities",
-      "name": "Poverty and social protection",
-      "description": "Child poverty and support for families"
+      "name": "Equitable Life Opportunities",
+      "description": "Child poverty and support for families",
+      "searchTerms": [
+        "Poverty and social protection"
+      ]
     },
     {
       "dimension": "Civil and Participation Rights",
-      "name": "Civil rights and participation",
-      "description": "Equal justice, privacy, play and culture"
+      "name": "Civil and Participation Rights",
+      "description": "Equal justice, privacy, play and culture",
+      "searchTerms": [
+        "Civil rights and participation"
+      ]
     }
   ],
   "topicAreas": {
-    "Basic Education": "Learn",
-    "Care, Mental Health and Psychosocial Well-being": "Survive and Thrive",
-    "Child Poverty": "Equitable Life Opportunities",
-    "Child Protection Systems": "Protection",
-    "Climate Change, Disaster Risks and Environmental Degradation": "Safe and Sustainable Environment",
-    "Early Childhood Education": "Learn",
-    "Equal Justice and Non-Discrimination": "Civil and Participation Rights",
-    "HIV and AIDS": "Survive and Thrive",
-    "Harmful Practices": "Protection",
-    "Health and Development in Early Childhood and Adolescence": "Survive and Thrive",
-    "Immunization": "Survive and Thrive",
-    "Inclusive Social Protection": "Equitable Life Opportunities",
-    "Internet and Right to Privacy": "Civil and Participation Rights",
-    "Learning Skills, Participation and Engagement": "Learn",
-    "Leisure and Culture": "Civil and Participation Rights",
-    "Maternal Nutrition": "Survive and Thrive",
-    "Maternal, Newborn and Child Health": "Survive and Thrive",
-    "Mental Health and Psychosocial Well-being": "Survive and Thrive",
     "Nutrition in Early Childhood": "Survive and Thrive",
     "Nutrition of Children and Adolescents": "Survive and Thrive",
-    "Online Sexual Abuse and Exploitation of Children": "Protection",
+    "Maternal Nutrition": "Survive and Thrive",
+    "Health and Development in Early Childhood and Adolescence": "Survive and Thrive",
+    "Maternal, Newborn and Child Health": "Survive and Thrive",
+    "Immunization": "Survive and Thrive",
+    "HIV and AIDS": "Survive and Thrive",
+    "Mental Health and Psychosocial Well-being": "Survive and Thrive",
+    "Early Childhood Education": "Learn and Acquire Skills for the Future",
+    "Basic Education": "Learn and Acquire Skills for the Future",
+    "Learning Skills, Participation and Engagement": "Learn and Acquire Skills for the Future",
+    "Violence against Children": "Protection from Violence, Abuse, Exploitation, Neglect, and Harmful Practices",
+    "Care, Mental Health and Psychosocial Well-being": "Protection from Violence, Abuse, Exploitation, Neglect, and Harmful Practices",
+    "Harmful Practices": "Protection from Violence, Abuse, Exploitation, Neglect, and Harmful Practices",
+    "Online Sexual Abuse and Exploitation of Children": "Protection from Violence, Abuse, Exploitation, Neglect, and Harmful Practices",
+    "Child Protection Systems": "Protection from Violence, Abuse, Exploitation, Neglect, and Harmful Practices",
     "Safe and Equitable Water, Sanitation, and Hygiene Practices in Households": "Safe and Sustainable Environment",
     "Safe and Equitable Water, Sanitation, and Hygiene Practices in Schools and Health Facilities": "Safe and Sustainable Environment",
-    "Violence against Children": "Protection"
+    "Climate Change, Disaster Risks and Environmental Degradation": "Safe and Sustainable Environment",
+    "Child Poverty": "Equitable Life Opportunities",
+    "Inclusive Social Protection": "Equitable Life Opportunities",
+    "Equal Justice and Non-discrimination": "Civil and Participation Rights",
+    "Child and Adolescent Engagement and Freedom of Expression": "Civil and Participation Rights",
+    "Internet and Right to Privacy": "Civil and Participation Rights",
+    "Leisure and Culture": "Civil and Participation Rights"
   },
   "legalStatus": {
     "646": {
